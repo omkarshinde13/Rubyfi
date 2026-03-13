@@ -1,0 +1,11 @@
+
+BSSID, First time seen, Last time seen, channel, Speed, Privacy, Cipher, Authentication, Power, # beacons, # IV, LAN IP, ID-length, ESSID, Key
+30:DE:4B:06:24:D3, 2026-02-28 11:57:41, 2026-02-28 11:58:31, 48, 866, WPA2, CCMP, PSK, -86,      472,     1143,   0.  0.  0.  0,  16, Comp & IT LAB 02, 
+
+Station MAC, First time seen, Last time seen, Power, # packets, BSSID, Probed ESSIDs
+4A:2D:8A:75:77:65, 2026-02-28 11:57:41, 2026-02-28 11:58:29, -66,      132, 30:DE:4B:06:24:D3,
+CE:4F:7F:50:85:C7, 2026-02-28 11:57:41, 2026-02-28 11:58:31, -87,     3482, 30:DE:4B:06:24:D3,
+2C:33:58:6B:E4:AA, 2026-02-28 11:57:48, 2026-02-28 11:58:29, -91,        6, 30:DE:4B:06:24:D3,
+C4:3D:1A:ED:62:DC, 2026-02-28 11:57:48, 2026-02-28 11:58:08,  -1,        3, 30:DE:4B:06:24:D3,
+74:97:79:F6:C8:DF, 2026-02-28 11:57:48, 2026-02-28 11:58:29,  -1,        5, 30:DE:4B:06:24:D3,
+

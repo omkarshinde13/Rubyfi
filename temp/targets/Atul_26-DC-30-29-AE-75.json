@@ -1,0 +1,9 @@
+{
+    "bssid": "26:DC:30:29:AE:75",
+    "ssid": "Atul",
+    "channel": 10,
+    "pwr": -36,
+    "enc": "WPA2",
+    "clients": 1,
+    "wps": "No"
+}
