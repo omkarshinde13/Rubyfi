@@ -184,7 +184,8 @@ class HandshakeCapture:
             sys.stdout.flush()
             time.sleep(0.25)
         
-        time.sleep(5)
+        # time.sleep(5)
+        os.system("clear") 
         print("\r" + colored("Report loaded successfully ✓", "green"))
 
         

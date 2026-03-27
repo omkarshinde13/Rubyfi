@@ -127,9 +127,9 @@ class DeauthAttack(BaseAttack):
                 sys.stdout.flush()
                 time.sleep(0.25)
             
-            time.sleep(5)
+            
             print("\r" + colored("Report loaded successfully ✓", "green"))
-            os.clear()
+            os.system("clear") 
             advisor.show(
                 attack_type="deauth",
                 target_ssid=self.ssid,

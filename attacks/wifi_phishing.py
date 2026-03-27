@@ -164,7 +164,7 @@ class WiFiPhishing(BaseNonMonitorAttack):
                     
                     time.sleep(5)
                     print("\r" + colored("Report loaded successfully ✓", "green"))
-                    os.clear()
+                    os.system("clear") 
                     advisor.show(
                         attack_type="evil_twin",
                         target_ssid=self.target_ssid,

@@ -197,9 +197,9 @@ class WiFiToolkit:
             print(colored(" [3]", "red", attrs=['bold']) + " 🔐 WPS PIN Attack")
             print(colored(" [4]", "red", attrs=['bold']) + " 🕵️ Evil Twin + DEAUTH (MiTM))")
             print(colored(" [5]", "red", attrs=['bold']) + " 📡 Beacon Flood (SSID Chaos)")
-            print(colored(" [6]", "red", attrs=['bold']) + " 🍋 SSL Stripping (HTTPS Downgrade)")
-            print(colored(" [7]", "red", attrs=['bold']) + " 🎯 DNS Spoofing (Redirection)")
-            print(colored(" [8]", "red", attrs=['bold']) + " 🎣 Wi-Fi Phishing (Firmware Upgrade)")
+            # print(colored(" [6]", "red", attrs=['bold']) + " 🍋 SSL Stripping (HTTPS Downgrade)")
+            # print(colored(" [7]", "red", attrs=['bold']) + " 🎯 DNS Spoofing (Redirection)")
+            print(colored(" [6]", "red", attrs=['bold']) + " 🎣 Wi-Fi Phishing (Firmware Upgrade)")
             print(colored(" [D]", "green", attrs=['bold']) + " 🔓 View Decrypted Credentials")
             print(colored(" [0]", "white") + " ⬅️  Back")
             
